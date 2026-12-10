@@ -1,0 +1,13 @@
+# LibreOffice lock files
+.~lock.*
+
+# Python
+__pycache__/
+*.py[cod]
+*_venv/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
